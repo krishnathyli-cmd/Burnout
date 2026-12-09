@@ -1,0 +1,265 @@
+import json
+import re
+from urllib.parse import quote
+import streamlit as st
+import streamlit.components.v1 as components
+from pathlib import Path
+
+st.set_page_config(page_title="F45 Workout Player", page_icon="🏋️", layout="centered")
+
+# Workout data was compiled from the public index at ectomorphing.com/all-f45-named-workouts/
+# (not an official or exhaustive F45 archive). See workouts.json.
+_ALL = json.loads((Path(__file__).parent / "workouts.json").read_text(encoding="utf-8"))
+UNLISTED = _ALL.pop("_unlisted")
+FORM = json.loads((Path(__file__).parent / "form.json").read_text(encoding="utf-8"))
+CDN = "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/"
+
+
+def form_for(ex):
+    """Form info for an exercise: exact match, else a close name that starts with it."""
+    if ex in FORM:
+        return FORM[ex]
+    low = ex.lower()
+    for k, v in FORM.items():
+        if k.lower().startswith(low) or low.startswith(k.lower()):
+            return v
+    return {}
+
+
+def imgs(ex):
+    f = form_for(ex)
+    return [f"{CDN}{f['id']}/{k}.jpg" for k in (0, 1)] if f.get("id") else []
+
+
+def video_q(ex):
+    q = re.split(r"\s\+\s|\s/\s", ex)[0]
+    q = re.sub(r"\(.*?\)|\b\d+\s*[xX]\b|\b[xX]\s*\d+\b|\b\d+\b|Tempo 4-0-1|Partnered|Revo|REVO", "", q)
+    return f"how to do {re.sub(r' +', ' ', q).strip()} exercise form"
+
+
+# Machines this studio doesn't have are swapped for a bike, treadmill or bodyweight move.
+SWAP = [
+    (r"ski erg.*", "Treadmill Sprint"),
+    (r"rowing \+ cycling", "Bike Seated + Treadmill Sprint"),
+    (r"(high-intensity )?rowing( machine)?( partnered)?|rowers", "Bike Seated"),
+    (r"bike erg seated", "Bike Seated"),
+    (r"rower knee tuck", "Feet Up Crunches"),
+    (r"sled pushes \+ skipping", "Bear Crawls + Skipping"),
+    (r"sled push", "Bear Crawls"),
+]
+
+
+def adapt(ex, on):
+    if on:
+        for pat, new in SWAP:
+            if re.fullmatch(pat, ex.strip(), re.I):
+                return new
+    return ex
+
+
+DATA = _ALL
+
+
+def arch(e):
+    """Pick a stick-figure animation for an exercise name (None when no good match)."""
+    f = re.split(r"\s\+\s|\s/\s", e.lower())[0]
+    f = re.sub(r"\(.*?\)|\b\d+\s*x\b|\bx\s*\d+\b|\b\d+\b", "", f)
+    has = lambda p: re.search(p, f)
+    if has(r"burpee|sprawl"): return "burpee"
+    if has(r"mountain climb"): return "climber"
+    if has(r"push[- ]?up|press[- ]?up|yogy"): return "pushup"
+    if has(r"\bplank\b|hollow"): return "plank"
+    if has(r"star jump|seal jack|jumping jack"): return "jump_star"
+    if has(r"jump squat|squat jump|speed squat"): return "jump_squat"
+    if has(r"tuck jump|box jump|broad jump|jump lunge|plyo lunge") : return "jump_tuck"
+    if has(r"squat|thruster|wall ball") and not has(r"press up"): return "squat"
+    if has(r"lunge|step[- ]?up"): return "lunge"
+    if has(r"deadlift|romanian|good morning|rdl"): return "hinge"
+    if has(r"swing") and not has(r"swing into"): return "swing"
+    if has(r"\brows?\b") and not has(r"rowing|rower"): return "row"
+    if has(r"shoulder press|push press|overhead press|arnold|hoffman"): return "press"
+    if has(r"curl") and not has(r"leg curl|hamstring|\bleg\b"): return "curl"
+    if has(r"v sit|sit[- ]?up"): return "situp"
+    if has(r"crunch|bicycle|flutter|leg raise|jackknife|russian"): return "crunch"
+    if has(r"slam"): return "slam"
+    if has(r"high knee|sprint|skipping|butt kick|fast feet|heel click|ice skater|a steps|quick step"): return "run"
+    return None
+
+
+def has_weight(e):
+    return bool(re.search(r"dumbbell|kettlebell|\bkb\b|\bdb\b|barbell|\bbb\b|plate|sandbag|deadball|dball|medicine ball|ybell|y-bell|revo|sledgehammer", e.lower()))
+
+
+def build_steps(exercises, rounds, names, pods=1, amrap=None, amrap_mins=4, tabata=None, brk=0, prep=10, pod_rounds=None, blocks=None, finisher=None):
+    """Flatten a workout into a list of timed steps the browser player runs."""
+    steps = []
+
+    def add(t, name, label, secs):
+        if secs > 0:
+            steps.append({"t": t, "name": name, "label": label, "secs": int(secs), "next": ""})
+
+    n = len(exercises)
+    size = max(1, -(-n // pods))
+    chunks = [] if blocks else [exercises[k:k + size] for k in range(0, n, size)]
+    for bi, b in enumerate(blocks or []):
+        sep = " ⇄ " if b.get("pair") else " → "
+        add("amrap", sep.join(b["moves"]), f"Block {bi+1}/{len(blocks)} · {b['secs']//60} min", b["secs"])
+        if bi < len(blocks) - 1 and b.get("rest"):
+            add("break", "Rest", "Between blocks", b["rest"])
+    for pi, chunk in enumerate(chunks):
+        pod = f"Pod {pi+1} · " if len(chunks) > 1 else ""
+        rr = pod_rounds[pi] if pod_rounds and pi < len(pod_rounds) else rounds
+        nm = names if names and len(names) == len(rr) else [f"Lap {k+1}" for k in range(len(rr))]
+        for li, (work, rest) in enumerate(rr):
+            for si, ex in enumerate(chunk):
+                label = f"{pod}{nm[li]} · Station {si+1}/{len(chunk)}"
+                add("work", ex, label, work)
+                add("rest", "Rest", label, rest)
+        if amrap:
+            add("amrap", " → ".join(amrap), f"{pod}AMRAP · as many rounds as possible", amrap_mins * 60)
+        if pi < len(chunks) - 1 and brk:
+            add("break", "Hydrate", "Between pods", brk)
+    if finisher:
+        add("amrap", finisher["name"], "Finisher", finisher["secs"])
+    for mv in tabata or []:
+        for r in range(1, 9):
+            add("work", mv, f"Tabata · Round {r}/8", 20)
+            add("rest", "Rest", f"Tabata · Round {r}/8", 10)
+    while steps and steps[-1]["t"] == "rest":
+        steps.pop()
+    for k, s in enumerate(steps):
+        nxt = next((x["name"] for x in steps[k+1:] if x["t"] != "rest"), "")
+        s["next"] = nxt
+        key = nxt if s["t"] == "rest" else s["name"]
+        if s["t"] in ("work", "rest") and key:
+            f = form_for(key)
+            s["q"] = f.get("q") or video_q(key)
+            if imgs(key):
+                s["img"] = imgs(key)
+        if s["t"] in ("work", "rest"):
+            an = arch(key)
+            if an:
+                s["anim"], s["wt"] = an, has_weight(key)
+    if steps and prep:
+        first = steps[0]
+        steps.insert(0, {"t": "ready", "name": first["name"], "label": "Get ready", "secs": int(prep), "next": "",
+                         **({"q": first["q"], "img": first.get("img", [])} if first.get("q") else {}),
+                         **({"anim": first["anim"], "wt": first["wt"]} if first.get("anim") else {})})
+    return steps
+
+
+def render_player(steps, title):
+    html = (Path(__file__).parent / "player.html").read_text(encoding="utf-8")
+    safe = lambda o: json.dumps(o).replace("</", "<\\/")
+    html = html.replace("__STEPS__", safe(steps)).replace("__TITLE__", safe(title))
+    if hasattr(st, "iframe"):
+        st.iframe(html, height=900)
+    else:  # older Streamlit versions
+        components.html(html, height=900, scrolling=True)
+
+
+def mmss(secs):
+    return f"{secs // 60}:{secs % 60:02d}"
+
+
+
+def install_hint():
+    """Best effort: let phones install the page as a full-screen app (needs static/ and .streamlit/config.toml)."""
+    code = ("""<script>
+    try{const d=window.parent.document,h=d.head;
+    const add=(t,a)=>{const e=d.createElement(t);for(const k in a)e.setAttribute(k,a[k]);h.appendChild(e)};
+    if(!d.querySelector('link[rel=manifest]')){
+      add('link',{rel:'manifest',href:'/app/static/manifest.json'});
+      add('link',{rel:'apple-touch-icon',href:'/app/static/icon-192.png'});
+      add('meta',{name:'theme-color',content:'#16a34a'});
+      add('meta',{name:'apple-mobile-web-app-capable',content:'yes'});
+      add('meta',{name:'mobile-web-app-capable',content:'yes'});
+      add('meta',{name:'apple-mobile-web-app-title',content:'Workouts'});}
+    }catch(e){}
+    </script>""")
+    if hasattr(st, "iframe"):
+        st.iframe(code, height=1)
+    else:
+        components.html(code, height=0)
+
+
+install_hint()
+st.title("🏋️ F45 Workout Player")
+tab1, tab2 = st.tabs(["Workout library", "Build your own"])
+
+with tab1:
+    studio = st.checkbox("My studio only has a bike and treadmill for cardio machines", value=True,
+                         help="Swaps rowing, ski erg and sled stations for a bike, treadmill or bodyweight move.")
+    division = st.selectbox("Division", list(DATA))
+    workout = st.selectbox("Workout", list(DATA[division]))
+    w = DATA[division][workout]
+    seqs = {w.get("first", "Published example"): w["stations"], **w.get("alt", {})}
+    seq = st.selectbox("Exercise sequence", list(seqs))
+    raw = seqs[seq]
+    ex = [adapt(e, studio) for e in raw]
+    swapped = sum(a != b for a, b in zip(raw, ex))
+    st.caption(w["format"])
+    if w.get("conf") == "low":
+        st.warning("Low confidence: " + w.get("note", "source details are thin."))
+    elif w.get("conf") == "standin":
+        st.info("Stand-in session: " + w.get("note", "built from F45's description, not the real class."))
+    elif w.get("conf") == "check":
+        st.info("Check against your studio: " + w.get("note", "some details were simplified."))
+    elif w.get("note"):
+        st.info(w["note"])
+
+    if swapped:
+        st.caption(f"Adapted for your studio: {swapped} machine station(s) swapped.")
+    rounds, names, pod_rounds = w["rounds"], w.get("names"), w.get("pod_rounds")
+    blocks = [{**b, "moves": [adapt(m, studio) for m in b["moves"]]} for b in w["blocks"]] if w.get("blocks") else None
+    amrap_list = [adapt(m, studio) for m in w["amrap"]] if w.get("amrap") else None
+    amrap_mins = 4
+    with st.expander("Timing options"):
+        prep = st.number_input("Get-ready seconds", 0, 60, 10, 5, key="prep1")
+        if w.get("amrap"):
+            amrap_mins = st.number_input("AMRAP minutes", 1, 10, 4, key="am1",
+                                         help="The source lists the AMRAP movements but not always the length; 4 min matches Special Ops.")
+        if st.checkbox("Use one custom work/rest for every station"):
+            cw = st.number_input("Work seconds", 5, 600, 40, 5)
+            cr = st.number_input("Rest seconds", 0, 300, 20, 5)
+            laps = st.number_input("Laps", 1, 10, len(rounds))
+            rounds, names, pod_rounds = [(int(cw), int(cr))] * int(laps), [f"Lap {k+1}" for k in range(int(laps))], None
+
+    steps = build_steps(ex, rounds, names, w.get("pods", 1), amrap_list, int(amrap_mins),
+                        w.get("tabata"), w.get("brk", 0), int(prep), pod_rounds, blocks, w.get("finisher"))
+    c1, c2 = st.columns(2)
+    c1.metric("Stations", len(ex))
+    c2.metric("Total time", mmss(sum(s["secs"] for s in steps)))
+    with st.expander("Review stations and form"):
+        for k, e in enumerate(ex, 1):
+            f = form_for(e)
+            c1, c2 = st.columns([1, 3])
+            if f.get("id"):
+                c1.image(imgs(e)[0], width=90)
+            c2.markdown(f"**{k}. {e}**")
+            if f.get("how"):
+                c2.caption(f"Reference: {f['move']} — " + " ".join(f["how"][:2]))
+            c2.markdown(f"[▶ Form video](https://www.youtube.com/results?search_query={quote(f.get('q') or video_q(e))})")
+    render_player(steps, f"{workout} ({division})")
+    st.caption(f"Source: [{workout} breakdown]({w['source']}) · timings and exercises vary by studio.")
+
+    if any(UNLISTED.values()):
+        with st.expander("Named workouts with no published exercise list"):
+            for div, lst in UNLISTED.items():
+                st.markdown(f"**{div}:** " + ", ".join(lst))
+
+with tab2:
+    st.write("Type one exercise per line, set the intervals, and run it in the same player.")
+    txt = st.text_area("Exercises (one per line)", "Squat Jumps\nPush-Ups\nMountain Climbers\nLunges\nPlank", height=160)
+    a, b, c = st.columns(3)
+    cw = a.number_input("Work (s)", 5, 600, 40, 5, key="cw2")
+    cr = b.number_input("Rest (s)", 0, 300, 20, 5, key="cr2")
+    cl = c.number_input("Laps", 1, 10, 3, key="cl2")
+    cprep = st.number_input("Get-ready seconds", 0, 60, 10, 5, key="prep2")
+    mine = [l.strip() for l in txt.splitlines() if l.strip()]
+    if mine:
+        s2 = build_steps(mine, [(int(cw), int(cr))] * int(cl), [f"Lap {k+1}" for k in range(int(cl))], prep=int(cprep))
+        st.metric("Total time", mmss(sum(s["secs"] for s in s2)))
+        render_player(s2, "Custom workout")
+    else:
+        st.warning("Add at least one exercise.")
