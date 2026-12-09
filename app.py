@@ -310,7 +310,7 @@ def install_hint():
 
 
 install_hint()
-st.title("🏋️ F45 Workout Player")
+st.title("🏋️ Burnout")
 tab1, tab2 = st.tabs(["Workout library", "Build your own"])
 
 with tab1:
