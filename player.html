@@ -1,0 +1,97 @@
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+#screen{border-radius:18px;padding:14px 14px 16px;color:#fff;transition:background .25s;min-height:430px;display:flex;flex-direction:column;gap:6px}
+.ready{background:#2563eb}.work{background:#16a34a}.rest{background:#dc2626}.amrap{background:#ea580c}.break{background:#0d9488}.done{background:#4b5563}
+#top{display:flex;justify-content:space-between;font-size:.85rem;opacity:.9}
+#phase{font-size:1.1rem;font-weight:800;letter-spacing:.15em;text-align:center;margin-top:4px}
+#name{font-size:clamp(1.3rem,5.5vw,2rem);font-weight:800;text-align:center;line-height:1.15;min-height:2.4em}
+#time{font-size:clamp(4.5rem,24vw,8rem);font-weight:900;text-align:center;font-variant-numeric:tabular-nums;line-height:1}
+#imgs{display:flex;gap:6px;justify-content:center;min-height:0}#imgs img{height:105px;border-radius:8px;background:#fff}#yt{color:#fff;text-align:center;font-size:.85rem;display:none;text-decoration:underline}
+#next{text-align:center;font-size:.95rem;opacity:.95;min-height:1.3em}
+#bar{height:8px;background:rgba(255,255,255,.3);border-radius:6px;overflow:hidden;margin-top:4px}#fill{height:100%;width:0;background:#fff}
+#meta{text-align:center;font-size:.8rem;opacity:.9}
+#btns{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}
+button{border:0;border-radius:12px;padding:12px 4px;font-size:.95rem;font-weight:700;background:rgba(255,255,255,.92);color:#111}
+button.main{grid-column:span 4;font-size:1.15rem;padding:16px}
+#opts{display:flex;gap:14px;justify-content:center;font-size:.85rem;margin-top:4px}
+#hist{margin-top:12px;font-size:.9rem;color:#333}#hist h4{margin:0 0 4px}#hist li{margin:2px 0}
+@media(prefers-color-scheme:dark){#hist{color:#ddd}}
+</style>
+<div id="screen" class="ready">
+ <div id="top"><span id="label"></span><span id="count"></span></div>
+ <div id="phase">GET READY</div><div id="name"></div><div id="imgs"></div><a id="yt" target="_blank" rel="noopener"></a><div id="time">00:00</div>
+ <div id="next"></div><div id="bar"><div id="fill"></div></div><div id="meta"></div>
+ <div id="btns">
+  <button class="main" id="go">▶ Start</button>
+  <button id="back">⏮ Back</button><button id="skip">⏭ Skip</button><button id="reset">↻ Restart</button><button id="fs">⛶ Full</button>
+ </div>
+ <div id="opts"><label><input type="checkbox" id="snd" checked> Beeps</label><label><input type="checkbox" id="voice" checked> Voice</label></div>
+</div>
+<div id="hist"></div>
+<script>
+const STEPS=__STEPS__, TITLE=__TITLE__;
+const $=id=>document.getElementById(id);
+let i=0,running=false,endTs=0,rem=0,lastSec=null,ctx=null,wake=null,finished=false;
+const total=STEPS.reduce((a,s)=>a+s.secs,0);
+const fmt=s=>{s=Math.max(0,Math.ceil(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const PH={ready:'GET READY',work:'WORK',rest:'REST',amrap:'AMRAP',break:'WATER BREAK'};
+function beep(f,d){if(!$('snd').checked)return;try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(.25,ctx.currentTime);o.start();o.stop(ctx.currentTime+d)}catch(e){}}
+function say(t){if(!$('voice').checked||!window.speechSynthesis)return;try{speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(t))}catch(e){}}
+async function lock(){try{if(navigator.wakeLock&&!wake)wake=await navigator.wakeLock.request('screen')}catch(e){}}
+function unlock(){try{if(wake){wake.release();wake=null}}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(running&&document.visibilityState==='visible'){wake=null;lock()}});
+function load(k,announce){
+ i=k;const s=STEPS[i];rem=s.secs*1000;lastSec=null;
+ $('screen').className=s.t;$('phase').textContent=PH[s.t];$('name').textContent=s.name;
+ $('label').textContent=s.label;$('count').textContent='Step '+(i+1)+' / '+STEPS.length;
+ $('next').textContent=s.next?'Next: '+s.next:'';
+ const im=$('imgs');im.innerHTML='';(s.img||[]).forEach(u=>{const e=document.createElement('img');e.src=u;e.alt='';e.onerror=()=>e.remove();im.appendChild(e)});
+ const yt=$('yt');if(s.q){yt.href='https://www.youtube.com/results?search_query='+encodeURIComponent(s.q);yt.textContent=(s.t==='rest'?'Next: ':'')+'▶ Form video';yt.style.display='block'}else yt.style.display='none';
+ draw();
+ if(announce){beep(880,.35);say(s.t==='rest'?'Rest. Next, '+(s.next||''):s.t==='break'?'Water break':s.name)}
+}
+function done(){
+ running=false;finished=true;unlock();$('screen').className='done';$('phase').textContent='COMPLETE';
+ $('name').textContent='Great work! 💪';$('time').textContent='00:00';$('next').textContent='';$('fill').style.width='100%';
+ $('go').textContent='▶ Start again';beep(660,.2);setTimeout(()=>beep(880,.2),250);setTimeout(()=>beep(1100,.4),500);say('Workout complete. Great work.');
+ log();
+}
+function elapsed(){let a=0;for(let k=0;k<i;k++)a+=STEPS[k].secs;return a+STEPS[i].secs-rem/1000}
+function draw(){
+ $('time').textContent=fmt(rem/1000);
+ const e=elapsed();$('fill').style.width=Math.min(100,e/total*100)+'%';
+ $('meta').textContent='Total left '+fmt(total-e)+' · of '+fmt(total);
+}
+function tick(){
+ if(!running)return;
+ rem=endTs-Date.now();const sec=Math.ceil(rem/1000);
+ if(sec!==lastSec){lastSec=sec;if(sec>=1&&sec<=3)beep(660,.12)}
+ if(rem<=0){ if(i>=STEPS.length-1){done();return} load(i+1,true);endTs=Date.now()+rem;lastSec=null;return}
+ draw();
+}
+setInterval(tick,200);
+$('go').onclick=()=>{
+ try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume()}catch(e){}
+ if(finished){finished=false;load(0,false)}
+ if(running){running=false;rem=endTs-Date.now();$('go').textContent='▶ Resume';unlock();if(window.speechSynthesis)speechSynthesis.cancel()}
+ else{running=true;endTs=Date.now()+rem;$('go').textContent='⏸ Pause';lock();if(elapsed()<0.5)say(STEPS[i].t==='ready'?'Get ready. First up, '+STEPS[i].name:STEPS[i].name)}
+};
+function jump(k){k=Math.max(0,Math.min(STEPS.length-1,k));finished=false;load(k,running);if(running)endTs=Date.now()+rem}
+$('skip').onclick=()=>{if(i>=STEPS.length-1){if(running||!finished)done()}else jump(i+1)};
+$('back').onclick=()=>jump(i-1);
+$('reset').onclick=()=>{running=false;finished=false;unlock();$('go').textContent='▶ Start';load(0,false)};
+$('fs').onclick=()=>{try{const el=$('screen');if(document.fullscreenElement)document.exitFullscreen();else el.requestFullscreen()}catch(e){}};
+const KEY='f45_history_v1';
+function getH(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return window.__h||[]}}
+function setH(h){window.__h=h;try{localStorage.setItem(KEY,JSON.stringify(h))}catch(e){}}
+const dstr=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+function log(){const h=getH();h.push({d:dstr(new Date()),t:TITLE,m:Math.round(total/60)});setH(h.slice(-200));renderH()}
+function renderH(){
+ const h=getH(),days=new Set(h.map(x=>x.d));let streak=0,d=new Date();if(!days.has(dstr(d)))d.setDate(d.getDate()-1);
+ while(days.has(dstr(d))){streak++;d.setDate(d.getDate()-1)}
+ const last=h.slice(-6).reverse().map(x=>'<li>'+x.d+' · '+x.t.replace(/</g,'&lt;')+' · '+x.m+' min</li>').join('');
+ $('hist').innerHTML='<h4>Training history</h4><div>'+h.length+' workouts logged · '+streak+'-day streak</div>'+(last?'<ul>'+last+'</ul><button id="clr" style="padding:6px 10px;font-size:.8rem">Clear history</button>':'<div>Finish a workout to log it here (saved on this device).</div>');
+ const c=$('clr');if(c)c.onclick=()=>{setH([]);renderH()};
+}
+load(0,false);renderH();
+</script>
