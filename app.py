@@ -5,7 +5,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 from pathlib import Path
 
-st.set_page_config(page_title="F45 Workout Player", page_icon="🏋️", layout="centered")
+st.set_page_config(page_title="Burnout", page_icon="🏋️", layout="centered")
 
 # Workout data was compiled from the public index at ectomorphing.com/all-f45-named-workouts/
 # (not an official or exhaustive F45 archive). See workouts.json.
