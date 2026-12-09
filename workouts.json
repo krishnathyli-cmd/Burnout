@@ -1,0 +1,2687 @@
+{
+"Cardio": {
+"Varsity": {
+"format": "9 stations · 5 timed sets",
+"rounds": [
+[
+20,
+10
+],
+[
+20,
+10
+],
+[
+20,
+10
+],
+[
+40,
+20
+],
+[
+60,
+30
+]
+],
+"names": [
+"Lap 1 · Set 1",
+"Lap 1 · Set 2",
+"Lap 1 · Set 3",
+"Lap 2",
+"Lap 3"
+],
+"source": "https://ectomorphing.com/f45-varsity-workout/",
+"stations": [
+"Kettlebell Swing",
+"10 Speed Squats + 2 Shoot Ups",
+"Step Trainer Plyo Jump Overs",
+"Sled Push",
+"Medicine Ball Shuffle with Rotation",
+"Rowing Machine",
+"Skipping",
+"Box Jumps",
+"10 Mountain Climbers + 6 Opposite Shoulder Touches"
+],
+"alt": {},
+"conf": "ok"
+},
+"Triple Threat": {
+"format": "12 stations · progressive intervals",
+"rounds": [
+[
+20,
+10
+],
+[
+40,
+20
+],
+[
+60,
+30
+]
+],
+"names": [
+"Lap 1",
+"Lap 2",
+"Lap 3"
+],
+"source": "https://ectomorphing.com/f45-triple-threat-workout/",
+"stations": [
+"Revo Bar Jump Squats",
+"Russian Twists",
+"10 Bicycle Crunches + 10 Mountain Climbers",
+"Sit Down then Box Jumps",
+"Lateral Jumps over Cone",
+"Kettlebell Squat and Pull-Up",
+"Speed Squats + Shoot Ups",
+"Bike Hover",
+"Bench Hops",
+"Deadball Round the World + 2 Jumping Lunges",
+"Bear Crawls",
+"10 Quick Steps + Burpee + Lateral Jump"
+],
+"alt": {},
+"conf": "ok"
+},
+"22": {
+"format": "18 stations · 2 laps",
+"rounds": [
+[
+40,
+15
+],
+[
+40,
+25
+]
+],
+"names": [
+"Work set",
+"Clean & move"
+],
+"source": "https://ectomorphing.com/f45-22-workout/",
+"stations": [
+"Ladder Deep Squat Jump In/Outs",
+"Ladder Medicine Ball Lateral Shuffle",
+"10 Dumbbell Punches + 2 Forward Lunges",
+"Dumbbell Maneater",
+"Deadball Combo Curl + Press",
+"Deadball Lateral Movement Power Slam",
+"Suspension Trainer: 2 Jump Squats + 4 Shuffle",
+"Kettlebell Single-Arm Clean from Floor",
+"10 Frog Squats + 2 Inchworms",
+"10 Bicycle Kicks + 2 Hip Thrusters",
+"Kettlebell Single-Arm Swing into High Pulls",
+"Agility Box Midline Taps",
+"Cones Defensive Line Shuffle",
+"Soft Box Explosive Step-Ups",
+"Revo 10 Shuffle + 2 Squat Press",
+"Revo Push Press",
+"Slides Plank Jack",
+"Plyo Lunge"
+],
+"alt": {},
+"conf": "ok"
+},
+"Marathon": {
+"format": "6-station circuit x3 laps, then AMRAP, then Tabata finisher",
+"rounds": [
+[
+40,
+15
+],
+[
+40,
+15
+],
+[
+40,
+15
+]
+],
+"names": [
+"Lap 1",
+"Lap 2",
+"Lap 3"
+],
+"amrap": [
+"Kettlebell Swings (15 reps)",
+"Dumbbell Step-Ups (12/side)",
+"Burpee Broad Jumps (10 reps)",
+"Shuttle Runs (20m x 5)",
+"Plank to Push-Up (10 reps)"
+],
+"tabata": [
+"High-Knee Sprints",
+"Mountain Climbers"
+],
+"source": "https://ectomorphing.com/f45-marathon-workout/",
+"stations": [
+"Battle Ropes",
+"Burpees",
+"Rowing Machine",
+"Jump Lunges",
+"Bicycle Crunches",
+"Treadmill Sprint"
+],
+"alt": {},
+"conf": "ok"
+},
+"Pipeline": {
+"format": "9 stations · 4 laps",
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"names": [
+"Lap 1",
+"Lap 2",
+"Lap 3",
+"Lap 4"
+],
+"source": "https://ectomorphing.com/f45-pipeline-workout/",
+"stations": [
+"Balance Trainer Squat Pulse",
+"Inchworm + 2 Sprawls",
+"Cones Triangle Run",
+"Y-bell Single Sprawl Lateral Jump",
+"Russian Twists + Mountain Climbers",
+"Soft Box Glute Kicks",
+"Ski Erg Staggered Stance",
+"Medicine Ball Shuffle + Rotation",
+"Shuttle Run with Mountain Climbers at Each End"
+],
+"alt": {},
+"conf": "ok"
+},
+"Redline": {
+"format": "9 stations · 5 sets, work rises 20→60s",
+"stations": [
+"5 X Deadball Slam + 2 X Inchworm",
+"Medicine Ball Squat Around The World",
+"Balance Trainer Reverse Burpees",
+"Lateral Run + 2 X Ice Skater",
+"Bike Hover",
+"Soft Box 10 X Fast Feet + Box Hop",
+"Cone 10 X Fast Feet + 2 X Burpee On Each Side",
+"5 X Double Foot Mountain Climbers + 2 X Lateral Shoot Throughs",
+"Step Trainer Lateral Hops + Reverse Shuffle"
+],
+"rounds": [
+[
+20,
+5
+],
+[
+30,
+5
+],
+[
+40,
+5
+],
+[
+50,
+5
+],
+[
+60,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-redline-workout/",
+"conf": "ok"
+},
+"Empire": {
+"format": "12 stations · 3 laps · 45/15",
+"stations": [
+"Standing Bike",
+"Squat Press",
+"Shuffle w/ Med Ball Overhead Hold",
+"Double-Foot Mountain Climbers",
+"Kettlebell Shoot Throughs",
+"Fast Feet into a Sprawl",
+"Rowers",
+"Box Jumps",
+"Dumbbell Punches",
+"Heel Clicks x Squat Pulses",
+"Ladder - Lateral 2 Feet In, 2 Feet Out",
+"Burpee x Squat Jump Pyramids"
+],
+"rounds": [
+[
+45,
+15
+],
+[
+45,
+15
+],
+[
+45,
+15
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-empire-workout/",
+"conf": "check",
+"note": "Source mentions a 50s hydration break between laps; not timed here."
+},
+"Afterglow": {
+"format": "6 stations · 3 laps, work shrinks 40→20s",
+"stations": [
+"Box Jumps + Burpees",
+"Kettlebell Swings + Battle Ropes",
+"Rowing + Cycling",
+"Jump Lunges + High Knees",
+"Plank Jacks + Mountain Climbers",
+"Sled Pushes + Skipping"
+],
+"rounds": [
+[
+40,
+15
+],
+[
+30,
+15
+],
+[
+20,
+15
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-afterglow-workout/",
+"conf": "check",
+"note": "Runs short (about 13 min); the source gives only 3 laps and no further structure."
+},
+"Abacus": {
+"format": "6 stations · 10 sets, work rises 20→28s then falls back",
+"stations": [
+"10 X High Knees 4 X Frog Stomp",
+"Deadball Over The Shoulder",
+"5 X Squat + 2 X Jumping Lunge",
+"Mountain Climbers + Shoulder Taps",
+"Kettlebell Clean",
+"2 X Burpees + 5 Sprawls"
+],
+"rounds": [
+[
+20,
+10
+],
+[
+22,
+10
+],
+[
+24,
+10
+],
+[
+26,
+10
+],
+[
+28,
+10
+],
+[
+28,
+10
+],
+[
+26,
+10
+],
+[
+24,
+10
+],
+[
+22,
+10
+],
+[
+20,
+10
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-abacus-workout/",
+"conf": "ok",
+"note": "Rises 20→28s over lap 1, falls back over lap 2 (intermediate steps interpolated)."
+},
+"Athletica": {
+"format": "9 stations · 3 pods · 4 laps · 45/15",
+"stations": [
+"Rb Handles Balance Trainer Shuffle And Pull",
+"5 X Tuck Jumps + 2 X Burpees",
+"Mountain Climber Wide",
+"Bike Hover",
+"Soft Box Explosive Step Ups",
+"Slides Track Run 2 X Squat Jump Slides Bear Crawl Back",
+"Deadball Lateral Movement Powerslam",
+"10 X Dumbbell Punches + 2 X Plyometric Lunges",
+"Ladders Ikky Shuffle"
+],
+"rounds": [
+[
+45,
+15
+],
+[
+45,
+15
+],
+[
+45,
+15
+],
+[
+45,
+15
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-athletica-workout/",
+"conf": "ok"
+},
+"Bears": {
+"format": "18 stations · 2 sets",
+"stations": [
+"V Sit Up",
+"Barbell Squat + Upright Row",
+"Spiderman Low Position Touches",
+"Agility Box Hurdle Forward Hurdle Jump + Back Pedal",
+"10 X Plyo Lunge + 2 X Squat Pulse",
+"Balance Trainer Crunch",
+"Soft Box Explosive Step Ups",
+"Kettlebell Clean And Press",
+"1 X Inchworm + 2 X Sprawl",
+"Lateral Shoot Through X 4 Elbow To Knees X10",
+"Sandbag Plank Drag",
+"Suspension Trainer Jump Squat",
+"Box Toe Taps",
+"Deadball Squat Throw Up",
+"Dumbbell Sprawl + Unilateral Power Pull Burpee",
+"Dumbbell Alternate Arm Speed Hammer Curl",
+"Ladder 3 Step, 2 Step",
+"Ski Erg Standing"
+],
+"rounds": [
+[
+35,
+10
+],
+[
+55,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-bears-workout/",
+"conf": "ok"
+},
+"Brixton": {
+"format": "Combat-style cardio · 10 stations · 2 laps · 40/20",
+"stations": [
+"Boxing shield 4 straight + 4 high + 4 uppercuts",
+"Boxing Shield Thigh Kicks with Reverse Jumps",
+"Boxing shield Combo LLR + 2 Jump Squats",
+"Boxing Shield Rip Hook Combo",
+"Boxing Shield Combo 2 x Left Knee + 2 x Right Knee",
+"Boxing Shield Punch and Sprawl",
+"Star Jumps",
+"Lateral Shoot Throughs",
+"1 x Inchworm + 2 x Prisoner Squat",
+"5 x Sprawl + 10 x High Knees"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-brixton-workout/",
+"conf": "check"
+},
+"Brooklyn": {
+"format": "10 stations · 2 pods",
+"stations": [
+"Ybell Front Squats",
+"Dumbbell Bench Press",
+"Pull-ups",
+"Kettlebell Swings",
+"Plank with Leg Lifts",
+"Box Jumps",
+"Battle Ropes",
+"Burpees",
+"Ski Erg",
+"Rowing"
+],
+"rounds": [
+[
+35,
+20
+],
+[
+35,
+20
+]
+],
+"pods": 2,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-brooklyn-workout/",
+"conf": "check",
+"pod_rounds": [
+[
+[
+35,
+20
+],
+[
+35,
+20
+]
+],
+[
+[
+45,
+15
+],
+[
+45,
+15
+],
+[
+45,
+15
+]
+]
+]
+},
+"Docklands": {
+"format": "12 stations · 3 pods · 4 laps, shrinking intervals",
+"stations": [
+"deadball overhead slams",
+"hand walks in and hand walks out",
+"10 x dumbbell punches + 2 x squat and press",
+"lateral line hop",
+"balance trainer 10 x mountain climber and overhead press",
+"speed sprawls",
+"sledgehammer twist into reverse lunge",
+"broad jump shuffle back",
+"revo triple switch and hold",
+"10 x ice skaters + 2 x lateral shoot through",
+"10 x bicycle kicks + 2 x Russian twist preview",
+"box toe taps"
+],
+"rounds": [
+[
+60,
+30
+],
+[
+30,
+10
+],
+[
+20,
+5
+],
+[
+20,
+5
+]
+],
+"pods": 3,
+"brk": 30,
+"source": "https://ectomorphing.com/f45-docklands-workout/",
+"conf": "check"
+},
+"Firestorm": {
+"format": "27 stations · 2 laps · 30/10",
+"stations": [
+"Battle Ropes Singles Hands Close – Wide",
+"Battle Ropes Cross Overs",
+"Battle Ropes Butt Kicks",
+"10 High Knees 5 Tuck Jumps",
+"Deadball Combo Row + Burpee",
+"Speed Sprawls",
+"Push-Up Position Donkey Kicks",
+"5 Double Foot Mountain Climbers + 4 Shoot Throughs",
+"Cones Jumps Forward + Backward Movement",
+"Sprinter Arms",
+"Deadball Frog Squat",
+"Step Trainers (X2) Shuffle + Fast Feet",
+"Dumbbell Alternating Arm Speed Hammer Curl",
+"Plate Weighted Sit Up",
+"Balance Trainer Dumbbell Jump On + Off + 4 Punches",
+"Explosive Heel Clicker Jumps",
+"Bike Seated",
+"Bike Seated",
+"Plate Squats + Scapula Squeeze",
+"Sandbag Snatch",
+"High Knees On The Spot",
+"Deadball Knee Touches Standing Left",
+"Sandbag Double Clean Fast Feet Sprawl",
+"Kettlebell Burpees",
+"Jump Squat",
+"Shuttle Sprint",
+"Shuttle Sprint With Lateral Jumps"
+],
+"rounds": [
+[
+30,
+10
+],
+[
+30,
+10
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-firestorm-workout/",
+"conf": "ok"
+},
+"Foxtrot": {
+"format": "12 stations · 4 sets alternating 45/15 and 20/10",
+"stations": [
+"Ground And Pound With A Lateral Jump",
+"Wood Chop",
+"Tuck Jumps, Lunges",
+"Bike",
+"A Steps",
+"Lateral Kettle Bell Swing",
+"Jumping On Step Trainer",
+"Mountain Climbers + Squat Jumps Onto Bose Ball",
+"Burpees + Squats",
+"Ladders",
+"Sprinter Arms With Jumps",
+"Push + Burpee, Feet Up Onto Soft Box"
+],
+"rounds": [
+[
+45,
+15
+],
+[
+20,
+10
+],
+[
+45,
+15
+],
+[
+20,
+10
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-foxtrot-workout/",
+"conf": "ok"
+},
+"Gravity": {
+"format": "9 stations · 3 pods · 4 laps · 45/15",
+"stations": [
+"Plyometric Lunge",
+"Wide Mountain Climber",
+"10x Shoot Throughs + 10x Heel Taps",
+"Ice Skater + Hop",
+"Leg Raise",
+"Push-up + Clap",
+"Burpee + 180 Jump",
+"Feet Up Crunches",
+"Shuttle Run with 10 Mountain Climbers each end"
+],
+"rounds": [
+[
+45,
+15
+],
+[
+45,
+15
+],
+[
+45,
+15
+],
+[
+45,
+15
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-gravity-workout/",
+"conf": "ok"
+},
+"MVP": {
+"format": "12 stations · 2 laps · 60/30",
+"stations": [
+"Burpees",
+"Jump Squats",
+"Mountain Climbers",
+"Rowing Machine",
+"Box Jumps",
+"Cycling",
+"Kettlebell Swings",
+"Shuttle Runs",
+"Plank Jacks",
+"Medicine Ball Slams",
+"High-Intensity Rowing",
+"Jump Lunges"
+],
+"rounds": [
+[
+60,
+30
+],
+[
+60,
+30
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-mvp-workout/",
+"conf": "low",
+"note": "Source example is generic; exercises change each session."
+},
+"Quarterbacks": {
+"format": "14 stations · 2 pods · 2 sets · 55/20",
+"stations": [
+"Barbell Bentover Row Overhand Grip",
+"Agility Box Lateral Runs",
+"Power Band Push-Up Pause",
+"5 X Squat Pulse + 2 X Squat Jump",
+"Kb Romanian Deadlift Tempo 4-0-1",
+"Cones Lateral Jumps Wide Receiver",
+"Deadball Combo Squat Curl + Press",
+"1 X Inchworm + 2 X Burpee",
+"Ladders Ikky Shuffle",
+"Rowing Machine",
+"Balance Trainer Jump On Jump Off",
+"Dumbbell Punches",
+"Triple Switch Hold + 5 X Ice Skater",
+"10 X Wide Mountain Climber + 2 X Push-Ups"
+],
+"rounds": [
+[
+55,
+20
+],
+[
+55,
+20
+]
+],
+"pods": 2,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-quarterbacks-workout/",
+"conf": "ok"
+},
+"Templars": {
+"format": "Partner cardio · 14 stations · 3 laps · 35/15",
+"stations": [
+"Partnered 6 x Dumbbell Punches 2 x Squat Jump",
+"10x Shoot Throughs 10 X Heel Taps",
+"Partnered Pulling 4 Steps",
+"Sandbag Push Up + Plank Drag",
+"Ladders Double Foot Side Jumps",
+"Partnered Leg Raise",
+"Kettlebell Single Arm Alternate Swings",
+"Side Plank with Reach",
+"SLIDES Burpee",
+"Lateral Tuck Jumps",
+"Squat Pulse Combo x 4",
+"10 x Russian Twist + 2 x Jackknives",
+"Partnered Cones Frog Squat Tag Shuttle Run",
+"REVO Jump Lunges"
+],
+"rounds": [
+[
+35,
+15
+],
+[
+35,
+15
+],
+[
+35,
+15
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-templars-workout/",
+"conf": "ok"
+},
+"Triple Double": {
+"format": "9 stations · 3 sets x 2 laps · 30/10",
+"stations": [
+"Burpees",
+"Box Jumps",
+"Battle Ropes",
+"Rowing Machine",
+"High Knees",
+"Mountain Climbers",
+"Kettlebell Swings",
+"Jump Rope",
+"Shuttle Runs"
+],
+"rounds": [
+[
+30,
+10
+],
+[
+30,
+10
+],
+[
+30,
+10
+],
+[
+30,
+10
+],
+[
+30,
+10
+],
+[
+30,
+10
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-triple-double-workout/",
+"conf": "low",
+"note": "Source example is generic; exercises vary by studio."
+}
+},
+"Resistance": {
+"The Piston": {
+"format": "12 stations · 3 laps",
+"rounds": [
+[
+35,
+25
+],
+[
+35,
+25
+],
+[
+40,
+20
+]
+],
+"names": [
+"Lap 1",
+"Lap 2",
+"Lap 3"
+],
+"source": "https://ectomorphing.com/f45-piston-workout/",
+"stations": [
+"Good Mornings",
+"Incline Chest Press",
+"Foot Tap Sit-Ups",
+"TRX Row",
+"Dead Ball Squat",
+"Racked Step-Ups on Soft Box",
+"Row",
+"Side Lunge with Dumbbells",
+"Spider-Man Push-Up",
+"Dumbbell Deadlift Squat",
+"Shoulder Press + Biceps Curl",
+"Russian Twists"
+],
+"alt": {},
+"conf": "ok"
+},
+"Two Fold": {
+"format": "Upper/lower split · 6 stations",
+"stations": [
+"Dumbbell Bench Press",
+"Lat Pulldowns",
+"Seated Shoulder Press",
+"Bent Over Rows",
+"Tricep Dips",
+"Bicep Curls"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-two-fold-workout/",
+"conf": "low",
+"note": "Source gives no station timings; 40/20 is a placeholder. Example is speculative."
+},
+"Titans": {
+"format": "9 stations · 3 pods · 4 sets",
+"stations": [
+"Ybell Front Squats",
+"Dumbbell Bench Press",
+"Pull-ups",
+"Kettlebell Swings",
+"Deadlifts",
+"Shoulder Press",
+"Bent-over Rows",
+"Box Jumps",
+"Plank with Leg Lifts"
+],
+"rounds": [
+[
+35,
+25
+],
+[
+35,
+25
+],
+[
+35,
+25
+],
+[
+35,
+30
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-titans-workout/",
+"conf": "check"
+},
+"Wyvern": {
+"format": "12 stations · 2 pods · pre-fatigue hold + weighted work",
+"stations": [
+"Dumbbell Bench Press",
+"Bent-over Rows",
+"Shoulder Press",
+"Bicep Curls",
+"Tricep Extensions",
+"Push-ups",
+"Goblet Squats",
+"Deadlifts",
+"Lunges",
+"Leg Press",
+"Calf Raises",
+"Box Jumps"
+],
+"rounds": [
+[
+60,
+15
+],
+[
+60,
+15
+],
+[
+60,
+15
+]
+],
+"pods": 2,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-wyvern-workout/",
+"conf": "low",
+"note": "Source: 20s pre-fatigue hold + 40s weighted work; 60/15 is an approximation. Example is illustrative."
+},
+"Wingman": {
+"format": "Partner resistance · 9 combo stations · 3 pods · 4 sets",
+"stations": [
+"Dumbbell Reverse Fly / Kettlebell Box Bentover Row",
+"Barbell Sumo Squat / Frog Squat Tempo 4-0-1",
+"Hollow Rock / Balance Trainer Alternate Limb Crunch",
+"Suspension Trainer Close Grip row / Dumbbell Swiss Ball Chest Press 4-0-1",
+"Barbell Romanian Deadlift Staggered / Plate Hip Thruster",
+"Deadball Squat Cleans / Y-Bell Double Hammer Curl Centre Grip",
+"Dumbbell Bench Arnold Press / Push Up Low Pulse",
+"Windscreen Wipers / AB Wheel",
+"Medicine Ball Over Head Hold Reverse Lunge / REVO Lying Tricep Extension Tempo 4-0-1"
+],
+"rounds": [
+[
+35,
+20
+],
+[
+35,
+30
+],
+[
+35,
+20
+],
+[
+35,
+30
+]
+],
+"pods": 3,
+"brk": 50,
+"source": "https://ectomorphing.com/f45-wingman-workout/",
+"conf": "check",
+"note": "Page lists 18 exercises; paired into 9 combo stations. Two 50s hydration breaks.",
+"choose": true
+},
+"Tokyo Disco": {
+"format": "12 stations · 2 pods · 3 sets · 35/25",
+"stations": [
+"Dumbbell Swiss Ball Chest Press with Pause",
+"Plate Bent Over Row with Pause",
+"Step Trainer Inclined Push Up to T",
+"Kettlebell Unilateral Row",
+"Dumbbell Tricep Kick Backs",
+"Chin Up Underhand Grip",
+"REVO Double Alternating Staggered Front Squat",
+"Plate Hip Thruster",
+"Sandbag Sumo Squat Tempo 4-0-1",
+"Medicine Ball Double Leg Curl",
+"Activation Bands Dumbbell Goblet Squat",
+"Barbell Romanian Deadlift Pause"
+],
+"rounds": [
+[
+35,
+25
+],
+[
+35,
+25
+],
+[
+35,
+25
+]
+],
+"pods": 2,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-tokyo-disco-workout/",
+"conf": "ok"
+},
+"Iceberg": {
+"format": "12 stations · 3 pods · 3 laps · 40/20",
+"stations": [
+"Kettlebell Suitcase Row",
+"Revo Good Morning",
+"Dumbbell Swiss Ball Chest Press",
+"Barbell Front Squat",
+"Chin Up Overhand Grip Pause",
+"Hip Thruster Pause",
+"Dumbbell Incline Bench Chest Fly Pause",
+"Dumbbell Step Trainer Alternating Reverse Lunge Pause",
+"Soft Box Plate Reverse Fly",
+"Deadball Romanian Deadlift",
+"Push Up Tricep",
+"Ybell Squat Pulses Under Grip"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-iceberg-workout/",
+"conf": "ok"
+},
+"Goat": {
+"format": "9 stations · 3 pods · pod 3 runs four laps",
+"stations": [
+"Deadlifts / Racked Squats Kettlebells",
+"Press Ups / Upright Row",
+"Lunges With Revo / Hamstring Curls With Slides",
+"Chin Up Hold / Chest Press",
+"Good Mornings / Sandbag Sumo Squats",
+"Triceps Kick Backs / Bicep Curls",
+"Shoulder Taps",
+"Spider-Man Push-Ups",
+"Duck Walks"
+],
+"rounds": [
+[
+60,
+20
+],
+[
+30,
+10
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-goat-workout/",
+"conf": "ok",
+"note": "Pods 1–2: 60/20 then 30/10. Pod 3: four laps (60/20, 30/10, repeat).",
+"pod_rounds": [
+[
+[
+60,
+20
+],
+[
+30,
+10
+]
+],
+[
+[
+60,
+20
+],
+[
+30,
+10
+]
+],
+[
+[
+60,
+20
+],
+[
+30,
+10
+],
+[
+60,
+20
+],
+[
+30,
+10
+]
+]
+]
+},
+"Double Down": {
+"format": "12 stations · 3 pods · 40/20",
+"stations": [
+"Deadball On Chest Good Morning",
+"Plate Hip Thruster",
+"Revo Standing Double Shoulder Press",
+"10 X Push Up + 2 X Shoulder Taps",
+"Dumbbell Hammer Curl Tempo 4-0-1",
+"Kb Rack Squat Tempo 4-0-1",
+"Balance Trainer Dumbbell Chest Fly Tempo 4-0-1",
+"Barbell Lying Tricep Extension Tempo 4-0-1",
+"Alternate Forward Lunge Pause",
+"Dumbbell Alternate Staggered Squat",
+"Ybell Single Straight Arm Crunch",
+"Ybell Double Regenade Row"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-double-down-workout/",
+"conf": "ok",
+"note": "Source gives no lap count; 3 laps per pod matches other 12-station, 40/20 workouts."
+},
+"All Star": {
+"format": "12 stations · 4 pods · 3 laps · 40/20",
+"stations": [
+"Sandbag 45° lunge",
+"DB front squats",
+"Spri Ball prone leg curl (hammies)",
+"TRX wide grip rows, overhand grip",
+"DB bent over fly",
+"DB flat bench fly",
+"DBall good mornings",
+"KB Romanian deads to tempo",
+"Power band front squat with pause and waiter grip",
+"BB Hoffman press",
+"Step incline narrow pushup to rotation",
+"Prone plates sub scap fly"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 4,
+"brk": 45,
+"source": "https://ectomorphing.com/f45-all-star-workout/",
+"conf": "ok"
+},
+"Angry Bird": {
+"format": "15 stations · 3 pods · 3 laps",
+"stations": [
+"Plate Box Overhead Step Up",
+"Dumbbell Deadlift, Paused",
+"Kettlebell Rack Squat Pause",
+"Revo Good morning",
+"Sandbag Reverse Lunge /w Rotation",
+"Rope Climb Advanced",
+"Kettlebell Upright Row",
+"Barbell Bicep Partials X3",
+"Dumbbell Push-Up Rotation",
+"Dumbbell Bench Flat Chest Fly",
+"Plank Lateral Walks",
+"Elbow Crunches",
+"Feet Up Crunches",
+"Rower Knee Tuck",
+"Swiss Ball Back Extensions /w Twists"
+],
+"rounds": [
+[
+40,
+15
+],
+[
+35,
+20
+],
+[
+20,
+10
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-angry-bird-workout/",
+"conf": "ok",
+"note": "Source lap-2 timing conflicts (25s vs 35s); the first example (35s) is used."
+},
+"Moon Hopper": {
+"format": "18 stations · 3 pods · 2 sets",
+"stations": [
+"Kettlebell Racked Sumo Squat Tempo 4-0-1",
+"REVO Front raise",
+"Power Band Push Press",
+"Barbell Good Mornings",
+"Barbell Reverse Curls",
+"Sledgehammer Tricep Blaster + Squats",
+"Chins Overhand Grip 1 and Half Rep",
+"Plate Tricep Extension",
+"Dumbbell Curtsey Squat",
+"Dumbbell Incline Bench Press 2 Sec Pause",
+"Powerband Low Rear Delt Fly",
+"Swiss Ball Dumbbell Chest Press",
+"Kettlebell Goblet Squat",
+"REVO Close grip bicep curl",
+"Sandbag Lateral Lunge",
+"Balance Trainer Hip Thruster",
+"Barbell Tricep Extension",
+"Dead Ball Combo Row And Burpee"
+],
+"rounds": [
+[
+35,
+15
+],
+[
+40,
+30
+]
+],
+"pods": 3,
+"brk": 40,
+"source": "https://ectomorphing.com/f45-moon-hopper-workout/",
+"conf": "ok"
+},
+"Red Diamond": {
+"format": "9 stations · 3 pods · 4 sets, work shrinks as rest grows",
+"stations": [
+"Dumbbell Swiss Ball Chest Press 4-0-1",
+"Barbell Bicep Partials X 3",
+"Kettlebell Upright Row",
+"Chin Up Underhand Grip",
+"Sledgehammer Tricep Blaster",
+"Balance Trainer Dumbbell Chest Fly Tempo 4-0-1",
+"Kettlebell Box Bent Over Row",
+"Revo Leg Raises",
+"Sandbag Push Up And Slow Plank Drag"
+],
+"rounds": [
+[
+45,
+15
+],
+[
+40,
+20
+],
+[
+35,
+25
+],
+[
+30,
+30
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-red-diamond-workout/",
+"conf": "ok"
+},
+"Renegade": {
+"format": "18 stations · 6 pods · 2 laps · 35/25",
+"stations": [
+"Barbell Front Squat",
+"Kettlebell Box Step Up",
+"Medicine Ball Crunch + Butterfly",
+"Dumbbell Renegade Row",
+"Barbell Bicep Pulses",
+"Plank Diagonal reach",
+"Suspension Trainer Wide grip rows",
+"REVO Double arm Bent over row",
+"Swiss Ball Back Extension",
+"Sandbag Sumo Squat + Bicep Curl + Shoulder Press",
+"Dumbbell Tricep Kick Backs",
+"Frog Crunch",
+"Deadball Romanian Deadlift Tempo 4-0-1",
+"Soft Box Explosive Single Leg Hip Thrusters",
+"Sledgehammer Sit Up Straight Arm Alternate Right",
+"Dumbbell Flat Bench Press",
+"Push Up + Single Arm Raise",
+"Hollow Rock"
+],
+"rounds": [
+[
+35,
+25
+],
+[
+35,
+25
+]
+],
+"pods": 6,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-renegade-workout/",
+"conf": "ok"
+},
+"Lonestar": {
+"format": "8 stations · 2 laps · single-sided work",
+"stations": [
+"Dumbbell Single Leg Staggered Romanian Deadlift",
+"Kettlebell Unilateral Row",
+"Dumbbell Alternate Forward Lunge",
+"Kettlebell Single Arm Alternate Swings",
+"Sandbag Reverse Lunge with Rotation",
+"Dumbbell Renegade Row",
+"Dumbbell Lateral Lunge",
+"Side Plank with Reach"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"Liberty": {
+"format": "12 stations · 3 laps · slow tempo",
+"stations": [
+"Kb Rack Squat Tempo 4-0-1",
+"Dumbbell Swiss Ball Chest Press 4-0-1",
+"Kettlebell Box Bent Over Row Tempo 4-0-1",
+"Kb Romanian Deadlift Tempo 4-0-1",
+"Dumbbell Hammer Curl Tempo 4-0-1",
+"Frog Squat Tempo 4-0-1",
+"Balance Trainer Dumbbell Chest Fly Tempo 4-0-1",
+"Barbell Lying Tricep Extension Tempo 4-0-1",
+"Sandbag Sumo Squat Tempo 4-0-1",
+"Deadball Romanian Deadlift Tempo 4-0-1",
+"REVO Lying Tricep Extension Tempo 4-0-1",
+"Plank with Leg Lifts"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"Gemini": {
+"format": "Choose upper or lower pod · 6 stations · 4 laps",
+"stations": [
+"Dumbbell Flat Bench Press",
+"Bent-over Rows",
+"Shoulder Press",
+"Dumbbell Tricep Kick Backs",
+"Dumbbell Bicep Curl",
+"Yogy Push-Up"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class.",
+"first": "Upper pod",
+"alt": {
+"Lower pod": [
+"Barbell Front Squat",
+"Deadlifts",
+"Alternate Forward Lunge Pause",
+"Plate Hip Thruster",
+"Soft Box Explosive Step Ups",
+"Calf Raises"
+]
+}
+},
+"Deuces": {
+"format": "Choose upper or lower pod · 7 stations · 2 laps",
+"stations": [
+"Dumbbell Flat Bench Press",
+"Kettlebell Upright Row",
+"Shoulder Press",
+"Dumbbell Tricep Kick Backs",
+"Chin Up Underhand Grip",
+"Dumbbell Renegade Row",
+"Yogy Push-Up"
+],
+"rounds": [
+[
+60,
+20
+],
+[
+60,
+25
+],
+[
+45,
+15
+],
+[
+45,
+25
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Timing from F45: 40s focus + 20s full-body move per set, merged here into one work step. Exercises are a stand-in.",
+"first": "Upper pod",
+"alt": {
+"Lower pod": [
+"Barbell Front Squat",
+"Kb Romanian Deadlift Tempo 4-0-1",
+"Alternate Forward Lunge Pause",
+"Plate Hip Thruster",
+"Soft Box Explosive Step Ups",
+"Sandbag Sumo Squat Tempo 4-0-1",
+"Dumbbell Goblet Squats"
+]
+}
+},
+"Alpha-style": {
+"format": "4 tri-sets · 3 laps each",
+"stations": [
+"Dumbbell Flat Bench Press",
+"Bent-over Rows",
+"Push-Up",
+"Barbell Front Squat",
+"Deadlifts",
+"Alternate Forward Lunge Pause",
+"Shoulder Press",
+"Dumbbell Bicep Curl",
+"Dumbbell Tricep Kick Backs",
+"Plank with Leg Lifts",
+"Bicycle Crunches",
+"Plate Weighted Sit Up"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 4,
+"brk": 45,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"Mkatz": {
+"format": "9 stations · 3 drop-set laps · 2-minute plank finisher",
+"stations": [
+"Barbell Front Squat",
+"Dumbbell Flat Bench Press",
+"Kettlebell Box Bent Over Row",
+"Deadlifts",
+"Shoulder Press",
+"Dumbbell Alternate Forward Lunge",
+"Bicep Curls",
+"Dumbbell Tricep Kick Backs",
+"Plate Hip Thruster"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class.",
+"finisher": {
+"name": "Plank Hold",
+"secs": 120
+}
+},
+"Panthers": {
+"format": "12 stations · 3 laps · overload to failure",
+"stations": [
+"Barbell Front Squat",
+"Dumbbell Flat Bench Press",
+"Bent-over Rows",
+"Deadlifts",
+"Shoulder Press",
+"Alternate Forward Lunge Pause",
+"Bicep Curls",
+"Dumbbell Tricep Kick Backs",
+"Yogy Push-Up",
+"Plate Hip Thruster",
+"Pull-ups",
+"Plank with Leg Lifts"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"Pegasus": {
+"format": "18 stations · 3 pods (strength, bodyweight, core) · 2 laps",
+"stations": [
+"Barbell Front Squat",
+"Dumbbell Flat Bench Press",
+"Bent-over Rows",
+"Deadlifts",
+"Shoulder Press",
+"Dumbbell Alternate Forward Lunge",
+"Yogy Push-Up",
+"Jump Squat",
+"Burpees",
+"Mountain Climbers",
+"Soft Box Explosive Step Ups",
+"Lateral Jumps over Cone",
+"Plank with Leg Lifts",
+"Bicycle Crunches",
+"Feet Up Crunches",
+"Russian Twists",
+"Plate Weighted Sit Up",
+"Revo Leg Raises"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"Romans": {
+"format": "9 stations · 3 pods · heavy compound lifts, long rest",
+"stations": [
+"Barbell Front Squat",
+"Deadlifts",
+"Dumbbell Flat Bench Press",
+"Bent-over Rows",
+"Shoulder Press",
+"Dumbbell Alternate Forward Lunge",
+"Plate Hip Thruster",
+"Pull-ups",
+"Barbell Squat Press"
+],
+"rounds": [
+[
+35,
+45
+],
+[
+35,
+45
+],
+[
+35,
+45
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class. F45 describes it as large compound lifts with maximum rest; one reviewer reported 18 stations done three times."
+}
+},
+"Hybrid": {
+"SoCal": {
+"format": "2 pods x 6 stations x 3 laps · 60s water break between pods",
+"pods": 2,
+"brk": 60,
+"rounds": [
+[
+60,
+30
+],
+[
+40,
+20
+],
+[
+20,
+10
+]
+],
+"names": [
+"Lap 1",
+"Lap 2",
+"Lap 3"
+],
+"source": "https://ectomorphing.com/f45-socal-workout/",
+"note": "The published session also has bodyweight finishers after each pod; they aren't timed here.",
+"stations": [
+"3 Single Knees + 1 Sprawl",
+"Dumbbell Hammer Curl + Shoulder Press",
+"Step Trainer Sprawl Lateral Shuffle",
+"Y-bell Double Clean + Squat Outer Grip",
+"Bike Erg Seated",
+"Medicine Ball Shuffle + Squat Jump",
+"Suspension Trainer Close Grip Row + Pulse",
+"5 Deadball Slams + 2 Prisoner Squats",
+"5 Sprawls + 2 Push-Ups",
+"Kettlebell Duck Walk Into Burpee",
+"Agility Box Side Hop Squats",
+"Dumbbell Romanian Deadlift x 2 + Row"
+],
+"alt": {
+"Example 2": [
+"Explosive Crouch Starts",
+"Dumbbell Alternate Lunge and Overhead Press",
+"Star Jumps + Push-Up + Wide Mountain Climber",
+"Soft Box Step-Up + Reverse Lunge",
+"Bike Seated Sprints",
+"Suspension Trainer Neutral Grip Row",
+"Barbell Romanian Deadlift + Underhand Grip Row",
+"Agility Ladder Deadball In-Out Jumps",
+"Ski Erg Explosive",
+"Sandbag Clean + Burpee",
+"Dumbbell Bench Press 1½ Pulses",
+"Lateral Fast Feet + Ground Touch"
+]
+},
+"conf": "ok"
+},
+"Special Ops": {
+"format": "2 pods x 6 stations x 3 laps · AMRAP after each pod · 60s water break",
+"pods": 2,
+"brk": 60,
+"rounds": [
+[
+20,
+10
+],
+[
+40,
+20
+],
+[
+60,
+30
+]
+],
+"names": [
+"Lap 1",
+"Lap 2",
+"Lap 3"
+],
+"amrap": [
+"Dumbbell Manmaker",
+"Ski Erg Standing",
+"Bear Crawls Back and Forward"
+],
+"source": "https://ectomorphing.com/f45-special-ops-workout/",
+"stations": [
+"Yogy Push-Up",
+"10 Frog Squats + 2 Plyo Lunges",
+"Revo Leg Raises",
+"Box Jump + Burpee",
+"Bike Erg Seated",
+"10 Mountain Climbers + 2 Shoot Throughs",
+"Burpee + 180 Jump",
+"Jump Squat",
+"Bicycle Ab Crunch",
+"Dumbbell Renegade Row",
+"Barbell Squat Press",
+"Plate Jackknives"
+],
+"alt": {},
+"conf": "ok"
+},
+"The Wringer": {
+"format": "12 stations · 2 pods · erg pod + combo pod",
+"stations": [
+"Bicycle Ab Crunch",
+"Ybell Alternate Reverse Lunge + Tricep Extension Under Grip",
+"High Plank + Shoulder Touch",
+"Dumbbell Goblet Squats",
+"Y Superman (Lying)",
+"Kettlebell Alternate Floor Row Neutral Grip",
+"Double Foot Mountain Climbers",
+"Sandbag Kneeling Arc Press",
+"A Steps + Clap",
+"Ybell Single Alternate Clean + Press Outer Grip",
+"Dumbbell Squat Isolation Single Arm Bicep Curl",
+"Dumbbell Single Leg Staggered Romanian Deadlift 5 Each Side"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 2,
+"brk": 90,
+"source": "https://ectomorphing.com/f45-wringer-workout/",
+"conf": "low",
+"note": "Source timings unclear; 40/20 is a placeholder. The inner erg pod is not included."
+},
+"The Joker": {
+"format": "18 stations · 6 pods of 3 · 2 laps",
+"stations": [
+"Step Trainer Low Squat Jumps",
+"Kettlebell Single Arm Alternate Swings",
+"Slides Pike",
+"Bike Seated",
+"Dumbbell Maneater",
+"Feet Up Crunches",
+"Suspension Trainer Bicep Curl + Wide Row",
+"10 X Mountain Climbers + 2 X Push Ups",
+"Heel Touch",
+"Deadball Combo Row And Burpee",
+"Dumbbell Front Squats",
+"Balance Trainer Plank + Alternate Knee To Elbow",
+"Bike Climb",
+"Dumbbell Curtsey Squat + Curl",
+"Flutter Kick",
+"Y-bell Plyo Lunge Pulse + Punch Under Grip",
+"Yogy Push-Up",
+"Plate Straight Arm Sit Up"
+],
+"rounds": [
+[
+60,
+20
+],
+[
+30,
+10
+]
+],
+"pods": 6,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-joker-workout/",
+"conf": "ok"
+},
+"NoHo": {
+"format": "18 stations · 3 laps",
+"stations": [
+"Battle Ropes 555",
+"Burpee",
+"Dumbbell Flat Bench Press",
+"Dumbbell Alternate Forward Lunge",
+"10 x Mountain Climbers + 2 x Shoulder Taps",
+"Bike Hover",
+"Chin Up Underhand Grip",
+"Kettlebell Burpees",
+"Medicine Ball Jump Squat",
+"Dumbbell Tricep Kick Backs",
+"Deadball Overhead Slams",
+"AB Wheel",
+"Rowing Machine",
+"REVO 10 x Shuffle 2 x Squat Jump",
+"Soft Box Explosive Step Ups",
+"Balance Trainer Plank Cross Overs",
+"Seal Jacks",
+"Sled push"
+],
+"rounds": [
+[
+20,
+10
+],
+[
+60,
+20
+],
+[
+20,
+10
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-noho-workout/",
+"conf": "ok"
+},
+"High Rise": {
+"format": "18 stations · 3 pods · 3 laps",
+"stations": [
+"Ybell Front Squats",
+"Dumbbell Bench Press",
+"Pull-ups",
+"Kettlebell Swings",
+"Plank with Leg Lifts",
+"Box Jumps",
+"Dumbbell Bicep Curl",
+"Dumbbell Hammer Curl",
+"Dumbbell Tricep Extension",
+"Kettlebell Cleans",
+"Kettlebell Snatches",
+"Kettlebell Press",
+"Barbell Deadlifts",
+"Overhead Press with Dumbbells",
+"Bicep Curls with Barbell",
+"Glute Bridges with Weight",
+"Bicycle Crunches",
+"TRX Rows"
+],
+"rounds": [
+[
+40,
+15
+],
+[
+40,
+15
+],
+[
+40,
+15
+]
+],
+"pods": 3,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-high-rise-workout/",
+"conf": "check",
+"note": "Source mentions AMRAP-style blocks that are not timed here."
+},
+"Heroes Hollywood": {
+"format": "Partner circuit · 18 stations · 3 laps",
+"stations": [
+"Box Partner Toe Taps",
+"Power Band Partner Squat Jump Side Pull",
+"Dumbbell Lateral Lunge Partnered",
+"Push Up + Shoulder Touch Partnered",
+"Bike Standing Partnered",
+"Burpee Hands-Off Partnered",
+"Kettlebell Box Bent Over Row Tempo 4-0-1 Partnered",
+"Kettlebell Swing Partnered",
+"Mountain Climber Wide Partnered",
+"Balance Trainer Jump On Jump Off Partnered",
+"Triple Switch + Single Leg Deadlift Partnered",
+"Ladder Ikky Shuffle Partnered",
+"Revo Bicep Curl Partnered",
+"Rowing Machine Partnered",
+"Dumbbell Bench Incline Chest Press Partnered",
+"Partnered Slides Hamstring Curls",
+"Deadball Over Shoulder Throw Partnered",
+"Bear Crawls Back And Forward Short Partnered"
+],
+"rounds": [
+[
+35,
+10
+],
+[
+35,
+15
+],
+[
+35,
+30
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-heroes-hollywood-workout/",
+"conf": "ok"
+},
+"Checkmate": {
+"format": "13 stations · strength + cardio",
+"stations": [
+"Ski Erg Standing",
+"Bike Erg Seated",
+"Balance Trainer Reverse Burpees",
+"Slides 10 X Mountain Climber 10 X High Knees",
+"Suspension Trainer Close Grip Row + Pulse",
+"Kettlebell Double Clean + Forward Lunge",
+"Ybell Side Lunge Single Arm Under Grip",
+"Dumbbell Incline Press 5 Left + 5 Right",
+"Plate Sumo Squat + Bicep Curl",
+"Plate Chest Push Overhead Press",
+"Plate Weighted Sit Up",
+"Plate Single Leg Deadlift",
+"Burpee"
+],
+"rounds": [
+[
+60,
+25
+],
+[
+60,
+25
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-checkmate-workout/",
+"conf": "check",
+"note": "The chess-style rep-ladder AMRAP is not timed here."
+},
+"3-Peat": {
+"format": "10 stations · 3 laps · 40/15",
+"stations": [
+"4 x Tuck Jump + 1x Burpee",
+"Medicine Ball Lunge Jump",
+"Soft Box Explosive Step Ups",
+"Push-Up",
+"Rowing Machine",
+"Barbell Squat Press",
+"Balance Trainer In & Out Jumps",
+"Peat Butterfly Sit Ups",
+"Double Foot Mountain Climber to Elbows",
+"Kettlebell Sumo Squat Upright Row"
+],
+"rounds": [
+[
+40,
+15
+],
+[
+40,
+15
+],
+[
+40,
+15
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/f45-3-peat-workout/",
+"conf": "ok"
+},
+"Apex": {
+"format": "6 supersets · 4 minutes each · rep pyramid",
+"stations": [
+"Dumbbell Flat Bench Press",
+"Yogy Push-Up",
+"Bent-over Rows",
+"Dumbbell Reverse Fly",
+"Barbell Front Squat",
+"Jump Squat",
+"Deadlifts",
+"Kettlebell Swings",
+"Shoulder Press",
+"Dumbbell Punches",
+"Bicep Curls",
+"Dumbbell Tricep Kick Backs"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class. Alternate the two moves in a rep pyramid for the 4 minutes.",
+"blocks": [
+{
+"moves": [
+"Dumbbell Flat Bench Press",
+"Yogy Push-Up"
+],
+"secs": 240,
+"rest": 45,
+"pair": true
+},
+{
+"moves": [
+"Bent-over Rows",
+"Dumbbell Reverse Fly"
+],
+"secs": 240,
+"rest": 45,
+"pair": true
+},
+{
+"moves": [
+"Barbell Front Squat",
+"Jump Squat"
+],
+"secs": 240,
+"rest": 45,
+"pair": true
+},
+{
+"moves": [
+"Deadlifts",
+"Kettlebell Swings"
+],
+"secs": 240,
+"rest": 45,
+"pair": true
+},
+{
+"moves": [
+"Shoulder Press",
+"Dumbbell Punches"
+],
+"secs": 240,
+"rest": 45,
+"pair": true
+},
+{
+"moves": [
+"Bicep Curls",
+"Dumbbell Tricep Kick Backs"
+],
+"secs": 240,
+"rest": 45,
+"pair": true
+}
+]
+},
+"Tempest": {
+"format": "9 stations · 3 laps · treadmill and bike intervals",
+"stations": [
+"Treadmill Sprint",
+"Bike Seated",
+"Burpees",
+"Kettlebell Swings",
+"Jump Lunges",
+"Battle Ropes",
+"Shuttle Runs",
+"Mountain Climbers",
+"Bike Hover"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"The Nines": {
+"format": "9 paired stations · 3 laps · primary + secondary move",
+"stations": [
+"Dumbbell Flat Bench Press / Yogy Push-Up",
+"Bent-over Rows / Dumbbell Reverse Fly",
+"Barbell Front Squat / Jump Squat",
+"Deadlifts / Kettlebell Swings",
+"Shoulder Press / Dumbbell Punches",
+"Alternate Forward Lunge Pause / Soft Box Explosive Step Ups",
+"Dumbbell Bicep Curl / Dumbbell Tricep Kick Backs",
+"Plate Hip Thruster / Plank with Leg Lifts",
+"Pull-ups / Kettlebell Upright Row"
+],
+"rounds": [
+[
+45,
+15
+],
+[
+45,
+15
+],
+[
+45,
+15
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"Valor": {
+"format": "4 AMRAP blocks · 6 minutes each",
+"stations": [
+"Burpees",
+"Kettlebell Swings",
+"Plate Weighted Sit Up",
+"Barbell Squat Press",
+"Bent-over Rows",
+"Skipping",
+"Jump Squat",
+"Yogy Push-Up",
+"Jump Lunges",
+"Mountain Climbers",
+"Deadlifts",
+"Box Jumps"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class. Do as many rounds as you can in each block.",
+"blocks": [
+{
+"moves": [
+"Burpees",
+"Kettlebell Swings",
+"Plate Weighted Sit Up"
+],
+"secs": 360,
+"rest": 60
+},
+{
+"moves": [
+"Barbell Squat Press",
+"Bent-over Rows",
+"Skipping"
+],
+"secs": 360,
+"rest": 60
+},
+{
+"moves": [
+"Jump Squat",
+"Yogy Push-Up",
+"Jump Lunges"
+],
+"secs": 360,
+"rest": 60
+},
+{
+"moves": [
+"Mountain Climbers",
+"Deadlifts",
+"Box Jumps"
+],
+"secs": 360,
+"rest": 60
+}
+]
+},
+"Track Stars": {
+"format": "18 partner stations · 3 laps · 45/20",
+"stations": [
+"Box Partner Toe Taps",
+"Power Band Partner Squat Jump Side Pull",
+"Dumbbell Lateral Lunge Partnered",
+"Push Up + Shoulder Touch Partnered",
+"Bike Standing Partnered",
+"Burpee Hands-Off Partnered",
+"Kettlebell Box Bent Over Row Tempo 4-0-1 Partnered",
+"Kettlebell Swing Partnered",
+"Mountain Climber Wide Partnered",
+"Balance Trainer Jump On Jump Off Partnered",
+"Triple Switch + Single Leg Deadlift Partnered",
+"Ladder Ikky Shuffle Partnered",
+"Revo Bicep Curl Partnered",
+"Rowing Machine Partnered",
+"Dumbbell Bench Incline Chest Press Partnered",
+"Partnered Slides Hamstring Curls",
+"Deadball Over Shoulder Throw Partnered",
+"Bear Crawls Back And Forward Short Partnered"
+],
+"rounds": [
+[
+45,
+20
+],
+[
+45,
+20
+],
+[
+45,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class. Uses the Heroes Hollywood station list."
+},
+"Hollywood": {
+"format": "18 stations · 3 pods · 3 laps · water breaks",
+"stations": [
+"Battle Ropes 555",
+"Burpee",
+"Dumbbell Flat Bench Press",
+"Dumbbell Alternate Forward Lunge",
+"10 x Mountain Climbers + 2 x Shoulder Taps",
+"Bike Hover",
+"Chin Up Underhand Grip",
+"Kettlebell Burpees",
+"Medicine Ball Jump Squat",
+"Dumbbell Tricep Kick Backs",
+"Deadball Overhead Slams",
+"AB Wheel",
+"Rowing Machine",
+"REVO 10 x Shuffle 2 x Squat Jump",
+"Soft Box Explosive Step Ups",
+"Balance Trainer Plank Cross Overs",
+"Seal Jacks",
+"Sled push"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 3,
+"brk": 60,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"West Hollywood": {
+"format": "18 stations · 3 pods · timing twist on lap 3",
+"stations": [
+"Battle Ropes 555",
+"Burpee",
+"Dumbbell Flat Bench Press",
+"Dumbbell Alternate Forward Lunge",
+"10 x Mountain Climbers + 2 x Shoulder Taps",
+"Bike Hover",
+"Chin Up Underhand Grip",
+"Kettlebell Burpees",
+"Medicine Ball Jump Squat",
+"Dumbbell Tricep Kick Backs",
+"Deadball Overhead Slams",
+"AB Wheel",
+"Rowing Machine",
+"REVO 10 x Shuffle 2 x Squat Jump",
+"Soft Box Explosive Step Ups",
+"Balance Trainer Plank Cross Overs",
+"Seal Jacks",
+"Sled push"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+25,
+10
+]
+],
+"pods": 3,
+"brk": 60,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"Loyals": {
+"format": "12 stations · 8 cardio : 4 resistance",
+"stations": [
+"Burpees",
+"Box Jumps",
+"Mountain Climbers",
+"Jump Squat",
+"Skipping",
+"Treadmill Sprint",
+"Bike Seated",
+"Shuttle Runs",
+"Dumbbell Flat Bench Press",
+"Deadlifts",
+"Bent-over Rows",
+"Barbell Front Squat"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"Mont Blanc": {
+"format": "12 ski-inspired stations · 3 laps",
+"stations": [
+"Speed Squats + Shoot Ups",
+"Lateral Jumps over Cone",
+"Bench Hops",
+"Ice Skater + Hop",
+"Jump Lunges",
+"Mountain Climbers",
+"Plyometric Lunge",
+"Dumbbell Single Leg Staggered Romanian Deadlift",
+"Balance Trainer In & Out Jumps",
+"Soft Box Explosive Step Ups",
+"Treadmill Sprint",
+"Burpee + 180 Jump"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"T10": {
+"format": "10 stations · alternating cardio and resistance · 4 laps",
+"stations": [
+"Burpees",
+"Dumbbell Flat Bench Press",
+"Treadmill Sprint",
+"Barbell Front Squat",
+"Skipping",
+"Bent-over Rows",
+"Box Jumps",
+"Deadlifts",
+"Bike Seated",
+"Shoulder Press"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+},
+"Miami Nights": {
+"format": "12 stations · 2 pods · cardio, resistance, bodyweight",
+"stations": [
+"Burpees",
+"Barbell Front Squat",
+"Mountain Climbers",
+"Dumbbell Flat Bench Press",
+"Treadmill Sprint",
+"Bent-over Rows",
+"Jump Lunges",
+"Deadlifts",
+"Bike Seated",
+"Yogy Push-Up",
+"Skipping",
+"Plank with Leg Lifts"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 2,
+"brk": 60,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in built from F45's one-line description, not the real class."
+}
+},
+"_unlisted": {},
+"Recovery": {
+"Flow": {
+"format": "12 mobility movements · 2 rounds · 40s work / 20s switch",
+"stations": [
+"Cat-Cow",
+"World's Greatest Stretch",
+"Thoracic Rotation",
+"90/90 Hip Switch",
+"Deep Squat Hold",
+"Hamstring Sweep",
+"Shoulder Circles",
+"Ankle Rocks",
+"Spiderman Lunge",
+"Thread the Needle",
+"Child's Pose",
+"Hip Flexor Stretch"
+],
+"rounds": [
+[
+40,
+20
+],
+[
+40,
+20
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in recovery session built from F45's description, not the real class."
+},
+"Mondrian 30": {
+"format": "15 dynamic movements · 2 rounds · 40s work / 10s switch",
+"stations": [
+"Leg Swings",
+"Arm Circles",
+"Inchworm Walkout",
+"Lunge with Twist",
+"Cossack Squat",
+"Cat-Cow",
+"Hip Circles",
+"Torso Twists",
+"Walking Knee Hugs",
+"Walking Quad Stretch",
+"Glute Bridge",
+"Bird Dog",
+"Downward Dog to Cobra",
+"Shoulder Rolls",
+"Neck Rolls"
+],
+"rounds": [
+[
+40,
+10
+],
+[
+40,
+10
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in recovery session built from F45's description, not the real class."
+},
+"Calypso Kings": {
+"format": "15 static stretches · 60s hold · 15s switch",
+"stations": [
+"Neck Stretch",
+"Chest Doorway Stretch",
+"Cross-Body Shoulder Stretch",
+"Triceps Stretch",
+"Seated Spinal Twist",
+"Cat Stretch",
+"Child's Pose",
+"Standing Hamstring Stretch",
+"Quad Stretch",
+"Hip Flexor Lunge Stretch",
+"Pigeon Pose",
+"Figure-4 Glute Stretch",
+"Calf Stretch",
+"Butterfly Stretch",
+"Lying Spinal Twist"
+],
+"rounds": [
+[
+60,
+15
+]
+],
+"pods": 1,
+"brk": 0,
+"source": "https://ectomorphing.com/all-f45-named-workouts/",
+"conf": "standin",
+"note": "Stand-in recovery session built from F45's description, not the real class."
+}
+}
+}
