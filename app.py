@@ -5,7 +5,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 from pathlib import Path
 
-st.set_page_config(page_title="F45 Workout Player", page_icon="🏋️", layout="centered")
+st.set_page_config(page_title="Burnout Site", page_icon="🏋️", layout="centered")
 
 # Workout data was compiled from the public index at ectomorphing.com/all-f45-named-workouts/
 # (not an official or exhaustive F45 archive). See workouts.json.
@@ -428,7 +428,7 @@ def install_hint():
       add('meta',{name:'theme-color',content:'#16a34a'});
       add('meta',{name:'apple-mobile-web-app-capable',content:'yes'});
       add('meta',{name:'mobile-web-app-capable',content:'yes'});
-      add('meta',{name:'apple-mobile-web-app-title',content:'Workouts'});}
+      add('meta',{name:'apple-mobile-web-app-title',content:'Burnout Site'});}
     }catch(e){}
     </script>""")
     if hasattr(st, "iframe"):
@@ -441,8 +441,15 @@ install_hint()
 st.markdown("<style>div.block-container{padding-top:1.2rem}</style>", unsafe_allow_html=True)
 
 # ---- Screen 1: pick ----
-h1, h2, h3 = st.columns([6, 1, 1], vertical_alignment="center")
-h1.markdown("### 🏋️ Workouts")
+st.markdown("""<style>
+.st-key-hdr [data-testid="stHorizontalBlock"]{flex-wrap:nowrap!important;gap:.4rem!important;align-items:center}
+.st-key-hdr [data-testid="stColumn"]{min-width:0!important;width:auto!important;flex:0 0 auto!important}
+.st-key-hdr [data-testid="stColumn"]:first-child{flex:1 1 auto!important}
+.st-key-hdr button{padding:.25rem .6rem!important;min-height:2.2rem}
+</style>""", unsafe_allow_html=True)
+hdr = st.container(key="hdr")
+h1, h2, h3 = hdr.columns([6, 1, 1], vertical_alignment="center")
+h1.markdown("### 🏋️ Burnout Site")
 if h2.button("↻", help="Reload the Google Sheet now"):
     load_library.clear()
     st.rerun()
